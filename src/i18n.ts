@@ -10,11 +10,13 @@ export const IT_TRANSLATIONS = {
     "Lingua cambiata. Ricarica Obsidian per applicarla ovunque.",
   "English": "Inglese",
   "Italian": "Italiano",
+  "Render local LaTeX & TikZ to crisp SVG in your vault.":
+    "Compila codice LaTeX e TikZ locale in SVG nitidi nel tuo vault.",
   "LaTeX rendering": "Rendering LaTeX",
   "Render LaTeX code blocks with local TeX":
     "Render dei blocchi LaTeX con TeX locale",
-  "Renders ```latex-vault blocks (and the legacy ```tikz, ```tikzcd, ```pgfplots) using the TeX installed on the system (MiKTeX/TeX Live). Any installed package works: TikZ, pgfplots, matrices, algorithms, code listings, math. Rendering happens before the TikZJax plugin, so it takes precedence.":
-    "Rende i blocchi ```latex-vault (e i vecchi ```tikz, ```tikzcd, ```pgfplots) con il TeX installato sul sistema (MiKTeX/TeX Live). Funziona qualsiasi pacchetto installato: TikZ, pgfplots, matrici, algoritmi, codice, matematica. Il rendering avviene prima del plugin TikZJax, quindi ha la precedenza.",
+  "Renders ```axioma blocks (plus the legacy ```latex-vault, ```tikz, ```tikzcd, ```pgfplots) using the TeX installed on the system (MiKTeX/TeX Live). Any installed package works: TikZ, pgfplots, matrices, algorithms, code listings, math. Rendering happens before the TikZJax plugin, so it takes precedence.":
+    "Rende i blocchi ```axioma (e i vecchi ```latex-vault, ```tikz, ```tikzcd, ```pgfplots) con il TeX installato sul sistema (MiKTeX/TeX Live). Funziona qualsiasi pacchetto installato: TikZ, pgfplots, matrici, algoritmi, codice, matematica. Il rendering avviene prima del plugin TikZJax, quindi ha la precedenza.",
   "Live preview in edit mode": "Anteprima in modifica (live preview)",
   "Show the image also in edit mode, below the code block. The preview updates automatically when the code changes.":
     "Mostra l'immagine anche in modalità modifica, sotto il blocco di codice. L'anteprima viene aggiornata automaticamente quando il codice cambia.",

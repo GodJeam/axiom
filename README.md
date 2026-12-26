@@ -1,10 +1,19 @@
-# LaTeX Vault
+<p align="center">
+  <img src="assets/banner.png" alt="Axioma — Render local LaTeX &amp; TikZ to crisp SVG in your vault" width="100%">
+</p>
 
-An **Obsidian** plugin that renders LaTeX code blocks in your vault using a **local TeX installation** (MiKTeX / TeX Live), producing SVG images: TikZ diagrams, pgfplots, matrices, algorithms, code listings, and math with **any installed package**, including the ones TikZJax cannot load.
+<p align="center">
+  <a href="https://obsidian.md/plugins?id=latex-vault"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fobsidianmd%2Fobsidian-releases%2Fmaster%2Fcommunity-plugin-stats.json&amp;query=%24%5B%22latex-vault%22%5D.downloads&amp;label=Obsidian%20downloads&amp;style=flat-square&amp;labelColor=101B20&amp;color=199B81" alt="Obsidian downloads"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-199B81?style=flat-square&amp;labelColor=101B20" alt="GPL-3.0 License"></a>
+</p>
+
+# Axioma
+
+An **Obsidian** plugin that renders LaTeX code blocks in your vault using a **local TeX installation** (MiKTeX / TeX Live), producing crisp SVG images: TikZ diagrams, pgfplots, matrices, algorithms, code listings, and math with **any installed package**, including the ones TikZJax cannot load.
 
 ## Features
 
-- Renders ```latex-vault blocks (plus legacy ```tikz, ```tikzcd, ```pgfplots) to **SVG using your local TeX** (MiKTeX / TeX Live), in both Reading mode and Live Preview (while respecting Source Mode).
+- Renders ```` ```axioma ```` blocks (plus legacy ```` ```latex-vault ````, ```` ```tikz ````, ```` ```tikzcd ````, ```` ```pgfplots ````) to **SVG using your local TeX** (MiKTeX / TeX Live), in both Reading mode and Live Preview (while respecting Source Mode).
 - Supports **any LaTeX package** (`pgfplots`, `circuitikz`, `tikz-cd`, `forest`, `nicematrix`, `algorithmicx`, `listings`, ...), unlike TikZJax.
 - Automatic `pdflatex + dvisvgm` / `latex + dvisvgm` fallback, automatic second pass for `nicematrix` and cross-references, bounded concurrency, and SVG-only disk caching.
 - **Dark mode adaptation**: choose between automatic color inversion (preserving hues), a light paper card, or unmodified rendering.
@@ -30,36 +39,36 @@ For the build you also need **Node.js**.
 ### From Obsidian Community Plugins (Recommended)
 
 1. Open **Settings → Community plugins → Browse** in Obsidian.
-2. Search for **LaTeX Vault**, click **Install**, and then **Enable**.
+2. Search for **Axioma**, click **Install**, and then **Enable**.
 
 ### From Source
 
 1. Clone the repo and build:
 
 ```bash
-git clone https://github.com/GodJeam/latex-vault.git
-cd latex-vault
+git clone https://github.com/GodJeam/axioma.git
+cd axioma
 npm install
 npm run build
 ```
 
-2. Copy the generated files into your vault:
+2. Copy the generated files into your vault *(the plugin keeps its original `latex-vault` ID for seamless updates)*:
 
-```
+```text
 <vault>/.obsidian/plugins/latex-vault/
     ├── main.js
     ├── manifest.json
     └── styles.css
 ```
 
-3. In Obsidian: Settings → Community plugins → enable **LaTeX Vault**.
+3. In Obsidian: Settings → Community plugins → enable **Axioma**.
 
 ## Usage
 
-Wrap LaTeX code in a ```latex-vault fenced block:
+Wrap LaTeX code in an ```` ```axioma ```` fenced block:
 
 ````markdown
-```latex-vault
+```axioma
 \begin{tikzpicture}
 \draw (0,0) circle (1);
 \end{tikzpicture}
@@ -69,11 +78,11 @@ Wrap LaTeX code in a ```latex-vault fenced block:
 Blocks are not limited to diagrams: matrices, pseudocode, code listings and formulas work too:
 
 ````markdown
-```latex-vault
+```axioma
 $\begin{pNiceMatrix} 1 & 2 \\ 3 & 4 \end{pNiceMatrix}$
 ```
 
-```latex-vault
+```axioma
 \begin{algorithmic}
 \For{$i = 1$ to $n$}
   \State $s \gets s + a_i$
@@ -107,13 +116,13 @@ Any other installed package can be loaded with `\usepackage` in the block or in 
 
 > **minted**: recent TeX Live versions run it in restricted mode. If yours does not, enable **shell-escape** in the settings (only for trusted vaults, since it lets code blocks execute commands).
 
-The ```latex-vault tag is dedicated to the plugin, so Obsidian's ```latex syntax highlighting keeps working for code you only want to show. The ```tikz, ```tikzcd and ```pgfplots tags still work for existing notes.
+The ```` ```axioma ```` tag is dedicated to the plugin, so Obsidian's ```` ```latex ```` syntax highlighting keeps working for code you only want to show. The legacy ```` ```latex-vault ````, ```` ```tikz ````, ```` ```tikzcd ````, and ```` ```pgfplots ```` tags keep working for existing notes.
 
-In the plugin settings you can configure the dark mode adaptation, rendering engine, binary paths, an extra preamble, shell-escape, and the interface language (English by default, Italian optional). Use the **Test** button to run an uncached check of your TeX setup, or trigger **Clear LaTeX rendering cache** and **Toggle LaTeX live preview** from the Command Palette.
+In **Settings → Axioma** you can configure the dark mode adaptation, rendering engine, binary paths, an extra preamble, shell-escape, and the interface language (English by default, Italian optional). Use the **Test** button to run an uncached check of your TeX setup, or trigger **Clear LaTeX rendering cache** and **Toggle LaTeX live preview** from the Command Palette.
 
 ## Privacy & Data Handling
 
-LaTeX Vault runs entirely locally inside Obsidian without telemetry, analytics, or network requests; all rendering is performed by your local TeX binaries (`pdflatex`/`latex` and `dvisvgm`).
+Axioma runs entirely locally inside Obsidian without telemetry, analytics, or network requests; all rendering is performed by your local TeX binaries (`pdflatex`/`latex` and `dvisvgm`).
 
 - **Settings**: Stored in `<vault>/.obsidian/plugins/latex-vault/data.json` and validated on load.
 - **Render cache**: Compiled SVGs are stored in a user-private temporary directory (`$TMPDIR/latex-vault-render-<uid>`, `0700` directory, `0600` files) and expire automatically after 14 days (capped at 256 MB). Intermediate `.tex`, `.aux`, `.log`, `.pdf`, and `.dvi` build files are removed immediately after each compilation.
@@ -123,8 +132,10 @@ LaTeX Vault runs entirely locally inside Obsidian without telemetry, analytics, 
 ## Project Structure
 
 ```text
+assets/            # Brand logo, monochrome Obsidian icon, README banner & social preview
 src/
 ├── main.ts        # Plugin entry point, commands, Reading Mode post-processor & settings validation
+├── brand.ts       # Official Axioma vector logo, monochrome icon & Settings branding helper
 ├── renderer.ts    # TeX source generation, bounded local compilation & SVG caching
 ├── livePreview.ts # CodeMirror 6 Live Preview extension & fence discovery
 ├── settings.ts    # Plugin settings tab & uncached TeX configuration test

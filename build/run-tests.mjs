@@ -38,6 +38,8 @@ try {
               export class Plugin {}
               export class PluginSettingTab {}
               export class Setting {}
+              export const addIcon = () => {};
+              export const setIcon = () => {};
               export const sanitizeHTMLToDom = (html) => ({ html });
             `,
             loader: "js",

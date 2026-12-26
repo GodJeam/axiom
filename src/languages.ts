@@ -1,7 +1,7 @@
-// Code block languages rendered by the plugin. "latex-vault" is the primary,
-// dedicated tag (it does not clash with Obsidian's own ```latex syntax
-// highlighting); the TikZ tags are kept for backward compatibility.
-export const LANGUAGES = ["latex-vault", "tikz", "tikzcd", "pgfplots"];
+// Code block languages rendered by Axioma. "axioma" is the primary dedicated tag
+// (avoiding clashes with Obsidian's own ```latex syntax highlighting);
+// "latex-vault" and the TikZ tags are kept permanently for backward compatibility.
+export const LANGUAGES = ["axioma", "latex-vault", "tikz", "tikzcd", "pgfplots"];
 
 export const LANGUAGE_SET = new Set(LANGUAGES);
 

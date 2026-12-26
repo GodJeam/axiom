@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="axsp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1418"/>
+      <stop offset="50%" stop-color="#0A0F12"/>
+      <stop offset="100%" stop-color="#0D1519"/>
+    </linearGradient>
+    <radialGradient id="axsp-ambient" cx="640" cy="206" r="305" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22B89A" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#148670" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0A0F12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="axsp-line-l" gradientUnits="userSpaceOnUse" x1="0" y1="261" x2="532" y2="261">
+      <stop offset="0%" stop-color="#4B6773" stop-opacity="0.06"/>
+      <stop offset="55%" stop-color="#24BE9F" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.46"/>
+    </linearGradient>
+    <linearGradient id="axsp-line-r" gradientUnits="userSpaceOnUse" x1="748" y1="261" x2="1280" y2="261">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.46"/>
+      <stop offset="45%" stop-color="#24BE9F" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#4B6773" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="axsp-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1" fill="#5ED8BF" opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="640" fill="url(#axsp-bg)"/>
+  <rect x="0" y="0" width="1280" height="640" fill="url(#axsp-grid)"/>
+  <rect x="0" y="0" width="1280" height="640" fill="url(#axsp-ambient)"/>
+
+  <g fill="none">
+    <line x1="0" y1="261" x2="528" y2="261" stroke="url(#axsp-line-l)" stroke-width="2.2"/>
+    <line x1="752" y1="261" x2="1280" y2="261" stroke="url(#axsp-line-r)" stroke-width="2.2"/>
+    <path d="M 0 261 C 180 261 250 172 364 172 C 440 172 480 222 532 222" stroke="url(#axsp-line-l)" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.65"/>
+    <path d="M 1280 261 C 1100 261 1030 172 916 172 C 840 172 800 222 748 222" stroke="url(#axsp-line-r)" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.65"/>
+    <line x1="364" y1="253" x2="364" y2="269" stroke="#24BE9F" stroke-opacity="0.5" stroke-width="1.6"/>
+    <line x1="464" y1="253" x2="464" y2="269" stroke="#5EEAD4" stroke-opacity="0.55" stroke-width="1.6"/>
+    <line x1="816" y1="253" x2="816" y2="269" stroke="#5EEAD4" stroke-opacity="0.55" stroke-width="1.6"/>
+    <line x1="916" y1="253" x2="916" y2="269" stroke="#24BE9F" stroke-opacity="0.5" stroke-width="1.6"/>
+    <rect x="361" y="169" width="6" height="6" fill="#24BE9F" opacity="0.55"/>
+    <rect x="913" y="169" width="6" height="6" fill="#24BE9F" opacity="0.55"/>
+  </g>
+
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" x="530" y="96" width="220" height="220">
+  <defs>
+    <linearGradient id="axsp-l-tl" gradientUnits="userSpaceOnUse" x1="79" y1="142" x2="256" y2="40">
+      <stop offset="0%" stop-color="#4B6773"/><stop offset="100%" stop-color="#668996"/>
+    </linearGradient>
+    <linearGradient id="axsp-l-tr" gradientUnits="userSpaceOnUse" x1="256" y1="40" x2="433" y2="142">
+      <stop offset="0%" stop-color="#587885"/><stop offset="100%" stop-color="#3C545E"/>
+    </linearGradient>
+    <linearGradient id="axsp-l-l" gradientUnits="userSpaceOnUse" x1="79" y1="142" x2="79" y2="346">
+      <stop offset="0%" stop-color="#405863"/><stop offset="100%" stop-color="#283942"/>
+    </linearGradient>
+    <linearGradient id="axsp-l-r" gradientUnits="userSpaceOnUse" x1="433" y1="142" x2="433" y2="346">
+      <stop offset="0%" stop-color="#31454F"/><stop offset="100%" stop-color="#1D2B32"/>
+    </linearGradient>
+    <linearGradient id="axsp-l-curve-l" gradientUnits="userSpaceOnUse" x1="150" y1="446" x2="256" y2="204">
+      <stop offset="0%" stop-color="#148A73"/>
+      <stop offset="62%" stop-color="#24BE9F"/>
+      <stop offset="100%" stop-color="#72EBD3"/>
+    </linearGradient>
+    <linearGradient id="axsp-l-curve-r" gradientUnits="userSpaceOnUse" x1="256" y1="204" x2="362" y2="446">
+      <stop offset="0%" stop-color="#4AD9BC"/>
+      <stop offset="55%" stop-color="#199B81"/>
+      <stop offset="100%" stop-color="#0E6B59"/>
+    </linearGradient>
+    <linearGradient id="axsp-l-area" gradientUnits="userSpaceOnUse" x1="256" y1="204" x2="256" y2="384">
+      <stop offset="0%" stop-color="#22B89A" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#12806B" stop-opacity="0.04"/>
+    </linearGradient>
+    <clipPath id="axsp-l-clip-l"><rect x="0" y="0" width="256" height="512"/></clipPath>
+    <clipPath id="axsp-l-clip-r"><rect x="256" y="0" width="256" height="512"/></clipPath>
+  </defs>
+
+  <!-- Outer Obsidian-Teal Hexagonal Arch (4 crisp architectural facets + inner chamfer rim, zero overlap!) -->
+  <polygon points="79.33,346.00 79.33,142.00 256.00,40.00 432.67,142.00 432.67,346.00 366.85,308.00 366.85,180.00 256.00,116.00 145.15,180.00 145.15,308.00" fill="#2B3D47"/>
+  <polygon points="79.33,346.00 79.33,142.00 131.29,172.00 131.29,316.00" fill="url(#axsp-l-l)"/>
+  <polygon points="79.33,142.00 256.00,40.00 256.00,100.00 131.29,172.00" fill="url(#axsp-l-tl)"/>
+  <polygon points="256.00,40.00 432.67,142.00 380.71,172.00 256.00,100.00"  fill="url(#axsp-l-tr)"/>
+  <polygon points="432.67,142.00 432.67,346.00 380.71,316.00 380.71,172.00" fill="url(#axsp-l-r)"/>
+
+  <polygon points="131.29,316.00 131.29,172.00 145.15,180.00 145.15,308.00" fill="#4A6773"/>
+  <polygon points="131.29,172.00 256.00,100.00 256.00,116.00 145.15,180.00" fill="#202F36"/>
+  <polygon points="256.00,100.00 380.71,172.00 366.85,180.00 256.00,116.00"  fill="#19252B"/>
+  <polygon points="380.71,172.00 380.71,316.00 366.85,308.00 366.85,180.00" fill="#38505A"/>
+
+  <!-- Shaded integral area between parabola and X-axis -->
+  <polygon points="164.58,384.00 170.30,362.20 176.01,341.81 181.72,322.83 187.44,305.25 193.15,289.08 198.86,274.31 204.58,260.95 210.29,249.00 216.00,238.45 221.72,229.31 227.43,221.58 233.15,215.25 238.86,210.33 244.57,206.81 250.29,204.70 256.00,204.00 261.71,204.70 267.43,206.81 273.14,210.33 278.85,215.25 284.57,221.58 290.28,229.31 296.00,238.45 301.71,249.00 307.42,260.95 313.14,274.31 318.85,289.08 324.56,305.25 330.28,322.83 335.99,341.81 341.70,362.20 347.42,384.00 347.42,384.00 164.58,384.00" fill="url(#axsp-l-area)"/>
+
+  <!-- Clean Vertical Y-Axis (↑) strictly inside the arch cavity (24px clear air below hex crown!) -->
+  <rect x="251.5" y="158" width="9" height="252" fill="#4E6B78"/>
+  <polygon points="241,170 256,142 271,170" fill="#7296A6"/>
+  <!-- Crisp Y-axis precision ticks -->
+  <rect x="244" y="266" width="24" height="4.5" fill="#4E6B78" opacity="0.8"/>
+  <rect x="244" y="324" width="24" height="4.5" fill="#4E6B78" opacity="0.8"/>
+
+  <!-- Crisp Horizontal X-Axis Vector (→) sitting cleanly BELOW the hex arch pillars (ZERO overlap!) -->
+  <rect x="104" y="376" width="296" height="16" fill="#5D7E8C"/>
+  <rect x="104" y="376" width="296" height="7" fill="#84A8B8"/>
+  <polygon points="390,362 434,384 390,384" fill="#84A8B8"/>
+  <polygon points="390,384 434,384 390,406" fill="#435E6B"/>
+
+  <!-- Sculpted 2-Tone Mathematical Parabola-A (crisp air gap inside the arch!) -->
+  <polygon points="134.15,446.00 134.86,442.68 139.31,422.80 143.76,403.75 148.21,385.52 152.68,368.12 157.14,351.54 161.62,335.78 166.11,320.84 170.61,306.72 175.12,293.41 179.66,280.90 184.21,269.19 188.80,258.28 193.43,248.15 198.11,238.80 202.87,230.21 207.71,222.38 212.69,215.28 217.84,208.91 223.23,203.27 228.95,198.39 235.07,194.32 241.65,191.19 248.69,189.19 256.00,188.50 263.31,189.19 270.35,191.19 276.93,194.32 283.05,198.39 288.77,203.27 294.16,208.91 299.31,215.28 304.29,222.38 309.13,230.21 313.89,238.80 318.57,248.15 323.20,258.28 327.79,269.19 332.34,280.90 336.88,293.41 341.39,306.72 345.89,320.84 350.38,335.78 354.86,351.54 359.32,368.12 363.79,385.52 368.24,403.75 372.69,422.80 377.14,442.68 377.85,446.00 346.12,446.00 342.47,429.71 338.09,410.95 333.71,393.04 329.34,376.00 324.98,359.80 320.62,344.47 316.27,330.00 311.94,316.39 307.62,303.66 303.32,291.80 299.05,280.81 294.80,270.72 290.60,261.52 286.45,253.23 282.37,245.85 278.38,239.40 274.52,233.89 270.84,229.34 267.40,225.73 264.28,223.06 261.57,221.24 259.32,220.17 257.52,219.65 256.00,219.50 254.48,219.65 252.68,220.17 250.43,221.24 247.72,223.06 244.60,225.73 241.16,229.34 237.48,233.89 233.62,239.40 229.63,245.85 225.55,253.23 221.40,261.52 217.20,270.72 212.95,280.81 208.68,291.80 204.38,303.66 200.06,316.39 195.73,330.00 191.38,344.47 187.02,359.80 182.66,376.00 178.29,393.04 173.91,410.95 169.53,429.71 165.88,446.00" fill="url(#axsp-l-curve-l)" clip-path="url(#axsp-l-clip-l)"/>
+  <polygon points="134.15,446.00 134.86,442.68 139.31,422.80 143.76,403.75 148.21,385.52 152.68,368.12 157.14,351.54 161.62,335.78 166.11,320.84 170.61,306.72 175.12,293.41 179.66,280.90 184.21,269.19 188.80,258.28 193.43,248.15 198.11,238.80 202.87,230.21 207.71,222.38 212.69,215.28 217.84,208.91 223.23,203.27 228.95,198.39 235.07,194.32 241.65,191.19 248.69,189.19 256.00,188.50 263.31,189.19 270.35,191.19 276.93,194.32 283.05,198.39 288.77,203.27 294.16,208.91 299.31,215.28 304.29,222.38 309.13,230.21 313.89,238.80 318.57,248.15 323.20,258.28 327.79,269.19 332.34,280.90 336.88,293.41 341.39,306.72 345.89,320.84 350.38,335.78 354.86,351.54 359.32,368.12 363.79,385.52 368.24,403.75 372.69,422.80 377.14,442.68 377.85,446.00 346.12,446.00 342.47,429.71 338.09,410.95 333.71,393.04 329.34,376.00 324.98,359.80 320.62,344.47 316.27,330.00 311.94,316.39 307.62,303.66 303.32,291.80 299.05,280.81 294.80,270.72 290.60,261.52 286.45,253.23 282.37,245.85 278.38,239.40 274.52,233.89 270.84,229.34 267.40,225.73 264.28,223.06 261.57,221.24 259.32,220.17 257.52,219.65 256.00,219.50 254.48,219.65 252.68,220.17 250.43,221.24 247.72,223.06 244.60,225.73 241.16,229.34 237.48,233.89 233.62,239.40 229.63,245.85 225.55,253.23 221.40,261.52 217.20,270.72 212.95,280.81 208.68,291.80 204.38,303.66 200.06,316.39 195.73,330.00 191.38,344.47 187.02,359.80 182.66,376.00 178.29,393.04 173.91,410.95 169.53,429.71 165.88,446.00" fill="url(#axsp-l-curve-r)" clip-path="url(#axsp-l-clip-r)"/>
+</svg>
+
+  <text x="640" y="424" text-anchor="middle" fill="#F4FAF8" font-family="Chivo, Adwaita Sans, sans-serif" font-size="96" font-weight="800" letter-spacing="-2.8">Axioma</text>
+  <text x="640" y="474" text-anchor="middle" fill="#9BB0B8" font-family="Chivo, Adwaita Sans, sans-serif" font-size="25" font-weight="400">Render local LaTeX &amp; TikZ to crisp SVG in your vault.</text>
+
+  <rect x="414" y="514" width="452" height="34" fill="#101B20" stroke="#253A44" stroke-width="1.2"/>
+  <text x="640" y="535.5" text-anchor="middle" fill="#8AA6B0" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="1.2">OBSIDIAN PLUGIN  ·  LOCAL TEX  ·  SVG ENGINE</text>
+
+  <rect x="1" y="1" width="1278" height="638" fill="none" stroke="#233740" stroke-width="2"/>
+</svg>
