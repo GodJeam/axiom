@@ -35,6 +35,8 @@ import {
   recalcEffect,
 } from "../src/livePreview";
 import { IT_TRANSLATIONS, translate, type TranslationKey } from "../src/i18n";
+import { LANGUAGES, LANGUAGE_SELECTOR, isLatexOpeningFence } from "../src/languages";
+import { AXIOM_ICON_ID, AXIOM_ICON_SVG, buildAxiomColorSvg } from "../src/brand";
 
 const MOCK_TEX_BIN = resolve(process.cwd(), "test", "mock-tex.mjs");
 
@@ -862,4 +864,32 @@ test("extractLatexErrorTail filters package-loading noise and keeps concise TeX 
     );
     renderer.destroy();
   });
+});
+
+test("Axiom brand SVG assets and ```axiom fence tag preserve legacy compatibility", () => {
+  assert.equal(LANGUAGES[0], "axiom");
+  assert.ok(LANGUAGES.includes("latex-vault"));
+  assert.ok(LANGUAGE_SELECTOR.includes("pre > code.language-axiom"));
+  assert.equal(isLatexOpeningFence("```axiom"), true);
+  assert.equal(isLatexOpeningFence("```latex-vault"), true);
+  assert.equal(isLatexOpeningFence("```latex"), false);
+
+  const doc = "```axiom\n\\draw (0,0) -- (1,1);\n```\n\n```latex-vault\n\\draw (0,0) circle (1);\n```";
+  const blocks = findLatexBlocks(EditorState.create({ doc }));
+  assert.equal(blocks.length, 2);
+  assert.equal(blocks[0].code, "\\draw (0,0) -- (1,1);");
+  assert.equal(blocks[1].code, "\\draw (0,0) circle (1);");
+
+  assert.equal(AXIOM_ICON_ID, "axiom-logo");
+  assert.equal(AXIOM_ICON_SVG.includes("<svg"), false);
+  assert.ok(AXIOM_ICON_SVG.includes('fill="currentColor"'));
+
+  const svg1 = buildAxiomColorSvg();
+  const svg2 = buildAxiomColorSvg();
+  assert.ok(svg1.startsWith("<svg ") && svg1.endsWith("</svg>"));
+  const id1 = svg1.match(/id="(ax-logo-\d+-tl)"/)?.[1];
+  const id2 = svg2.match(/id="(ax-logo-\d+-tl)"/)?.[1];
+  assert.ok(id1 && id2 && id1 !== id2, "Axiom gradient IDs should be unique per render");
+  assert.ok(svg1.includes(`fill="url(#${id1})"`));
+  assert.ok(svg2.includes(`fill="url(#${id2})"`));
 });

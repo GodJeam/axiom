@@ -1,8 +1,8 @@
 {
   "name": "latex-vault",
   "version": "0.5.0",
-  "description": "LaTeX rendering for Obsidian using a local TeX installation",
-  "repository": "https://github.com/GodJeam/latex-vault",
+  "description": "Axiom — local LaTeX and TikZ to SVG rendering for Obsidian",
+  "repository": "https://github.com/GodJeam/axiom",
   "main": "main.js",
   "scripts": {
     "dev": "node build/esbuild.config.mjs",
@@ -11,6 +11,7 @@
   },
   "keywords": [
     "obsidian",
+    "axiom",
     "latex",
     "tikz",
     "pgfplots",

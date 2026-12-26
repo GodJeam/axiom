@@ -1,4 +1,4 @@
-# Contributing to LaTeX Vault
+# Contributing to Axiom
 
 ## Branches
 

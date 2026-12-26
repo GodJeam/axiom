@@ -1,6 +1,7 @@
 import { App, Notice, PluginSettingTab, Setting } from "obsidian";
 import type LatexVaultPlugin from "./main";
 import type { Language, TranslationKey } from "./i18n";
+import { renderAxiomColorLogo } from "./brand";
 
 export type LatexEngine = "auto" | "pdf" | "dvi";
 export type DarkModeAdaptation = "auto" | "paper" | "none";
@@ -68,6 +69,22 @@ export class LatexSettingTab extends PluginSettingTab {
     const t = (s: TranslationKey) => this.plugin.t(s);
     containerEl.empty();
 
+    const header = containerEl.createDiv({ cls: "ax-settings-brand" });
+    const logoEl = header.createDiv({ cls: "ax-settings-brand-logo" });
+    renderAxiomColorLogo(logoEl);
+
+    const meta = header.createDiv({ cls: "ax-settings-brand-meta" });
+    const titleRow = meta.createDiv({ cls: "ax-settings-brand-title-row" });
+    titleRow.createSpan({ text: "Axiom", cls: "ax-settings-brand-name" });
+    titleRow.createSpan({
+      text: `v${this.plugin.manifest.version}`,
+      cls: "ax-settings-brand-version",
+    });
+    meta.createDiv({
+      text: t("Render local LaTeX & TikZ to crisp SVG in your vault."),
+      cls: "ax-settings-brand-tagline",
+    });
+
     new Setting(containerEl).setName(t("LaTeX rendering")).setHeading();
 
     new Setting(containerEl)
@@ -92,7 +109,7 @@ export class LatexSettingTab extends PluginSettingTab {
     new Setting(containerEl)
       .setName(t("Render LaTeX code blocks with local TeX"))
       .setDesc(t(
-        "Renders ```latex-vault blocks (and the legacy ```tikz, ```tikzcd, ```pgfplots) using the TeX installed on the system (MiKTeX/TeX Live). Any installed package works: TikZ, pgfplots, matrices, algorithms, code listings, math. Rendering happens before the TikZJax plugin, so it takes precedence."
+        "Renders ```axiom blocks (plus the legacy ```latex-vault, ```tikz, ```tikzcd, ```pgfplots) using the TeX installed on the system (MiKTeX/TeX Live). Any installed package works: TikZ, pgfplots, matrices, algorithms, code listings, math. Rendering happens before the TikZJax plugin, so it takes precedence."
       ))
       .addToggle((toggle) =>
         toggle
