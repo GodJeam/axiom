@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Offline Mock TeX & dvisvgm simulator for LaTeX Vault.
+ * Offline Mock TeX & dvisvgm simulator for Axioma.
  *
  * Used by `npm test` (and optionally in Obsidian Settings -> Binary paths)
  * to exercise LatexRenderer end-to-end without requiring a TeX installation.

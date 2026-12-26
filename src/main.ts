@@ -10,6 +10,7 @@ import {
 } from "./settings";
 import { translate, type TranslationKey } from "./i18n";
 import { LANGUAGE_SELECTOR } from "./languages";
+import { registerAxiomaIcon } from "./brand";
 import { createLoadingStatus, renderErrorElement, renderSvgElement } from "./ui";
 
 const DARK_MODE_CLASSES: Record<DarkModeAdaptation, string> = {
@@ -24,6 +25,7 @@ export default class LatexVaultPlugin extends Plugin {
   renderConfigVersion = 0;
 
   async onload(): Promise<void> {
+    registerAxiomaIcon();
     const { data, fromLegacyPlugin } = await this.loadLegacyAwareData();
     const { settings: migrated, changed } = migrateSettings(data);
     this.settings = migrated;

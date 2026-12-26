@@ -1,4 +1,4 @@
-# Contributing to LaTeX Vault
+# Contributing to Axioma
 
 ## Branches
 
@@ -28,4 +28,4 @@ To test inside Obsidian, copy `main.js`, `manifest.json`, and `styles.css` to `<
 
 - Follow [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `perf:`, `refactor:`, `docs:`, `test:`, `build:`, `chore:`).
 - Keep user-facing strings typed and translated in both `en` and `it` inside [`src/i18n.ts`](src/i18n.ts), and share Reading/Edit DOM helpers via [`src/ui.ts`](src/ui.ts).
-- Add regression tests under `test/` for bug fixes and new renderer/editor behavior; CI runs `npm test` and `npm run build` on both Ubuntu and Windows.
+- Add regression tests under `test/` for bug fixes and new renderer/editor behavior; CI runs `npm test` and `npm run build` on Ubuntu, macOS, and Windows.

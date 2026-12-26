@@ -1,4 +1,4 @@
-/* ====== LaTeX Vault ====== */
+/* ====== Axioma (LaTeX → SVG) ====== */
 
 @keyframes latex-spin {
   to {
@@ -83,6 +83,7 @@
 /* Hide Code Styler's header for LaTeX blocks (its fold toggle cannot be
    driven from another plugin and would appear "open" while the code is
    hidden). */
+.code-styler-header-container.language-axioma,
 .code-styler-header-container.language-latex-vault,
 .code-styler-header-container.language-tikz,
 .code-styler-header-container.language-tikzcd,
@@ -109,6 +110,8 @@
 }
 
 /* Hide the broken image Obsidian shows for unrecognised latex block tags */
+.block-language-axioma img[src*="invalid.site"],
+.block-language-axioma img[src*="img-not-found"],
 .block-language-latex-vault img[src*="invalid.site"],
 .block-language-latex-vault img[src*="img-not-found"],
 .block-language-tikz img[src*="invalid.site"],
@@ -145,4 +148,64 @@
   font-family: var(--font-monospace);
   font-size: var(--font-smaller);
   color: var(--text-normal);
+}
+
+/* ====== Axioma Brand Header (Settings) ====== */
+
+.ax-logo-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ax-settings-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 4px 0 18px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.ax-settings-brand-logo {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.ax-settings-brand-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ax-settings-brand-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ax-settings-brand-name {
+  font-size: var(--font-ui-large, 18px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-normal);
+  line-height: 1.2;
+}
+
+.ax-settings-brand-version {
+  font-family: var(--font-monospace);
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: var(--radius-s);
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-muted);
+}
+
+.ax-settings-brand-tagline {
+  font-size: var(--font-ui-small, 13px);
+  color: var(--text-muted);
+  line-height: 1.35;
 }
