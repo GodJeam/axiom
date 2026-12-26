@@ -1,6 +1,6 @@
 {
   "name": "latex-vault",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Axiom — local LaTeX and TikZ to SVG rendering for Obsidian",
   "repository": "https://github.com/GodJeam/axiom",
   "main": "main.js",
